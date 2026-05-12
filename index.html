@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#FFFFFF" />
+<title>SEED Media — A creative studio that grows ideas.</title>
+<meta name="description" content="SEED Media is a creative studio crafting bold brands, digital experiences and motion that grow." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="seed.css" />
+</head>
+<body>
+
+<!-- ============== CURSOR ============== -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+  <span class="cursor-label" id="cursorLabel"></span>
+</div>
+
+<!-- ============== PRELOADER ============== -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader-stage">
+    <div class="preloader-logo">
+      <span class="pl-letter">S</span>
+      <span class="pl-letter">E</span>
+      <span class="pl-letter">E</span>
+      <span class="pl-letter">D</span>
+    </div>
+    <div class="preloader-bar"><span></span></div>
+    <div class="preloader-count"><span id="plCount">0</span><i>%</i></div>
+  </div>
+</div>
+
+<!-- ============== NOISE ============== -->
+<div class="noise" aria-hidden="true"></div>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top" data-magnetic>
+    <span class="brand-mark">
+      <span class="brand-core">SEED</span><span class="brand-dot"></span>
+    </span>
+    <span class="brand-sub">media</span>
+  </a>
+  <nav class="nav-links" aria-label="primary">
+    <a href="#work" data-hover>Work</a>
+    <a href="#services" data-hover>Services</a>
+    <a href="#studio" data-hover>Studio</a>
+    <a href="#contact" data-hover>Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact" data-magnetic data-cursor="Let's talk">
+    <span class="cta-inner">
+      <span class="cta-text"><i>Start a project</i><i>Start a project</i></span>
+      <span class="cta-arrow">↗</span>
+    </span>
+  </a>
+</header>
+
+<main id="top">
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+
+  <div class="hero-marquee" aria-hidden="true">
+    <div class="hm-track">
+      <span>Brand · Digital · Motion · Strategy ·</span>
+      <span>Brand · Digital · Motion · Strategy ·</span>
+      <span>Brand · Digital · Motion · Strategy ·</span>
+      <span>Brand · Digital · Motion · Strategy ·</span>
+    </div>
+  </div>
+
+  <div class="hero-meta">
+    <div class="hero-meta-row">
+      <span class="dot-live"></span>
+      <span>Available — Summer ’26</span>
+    </div>
+    <div class="hero-meta-row">
+      <span>Mumbai · Remote · Worldwide</span>
+    </div>
+  </div>
+
+  <h1 class="hero-title" aria-label="A creative studio that grows ideas.">
+    <span class="hl-line">
+      <span class="reveal"><span>A&nbsp;creative</span></span>
+    </span>
+    <span class="hl-line hl-line--center">
+      <span class="reveal"><span>studio that</span></span>
+      <span class="hl-orb" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" /></svg>
+      </span>
+    </span>
+    <span class="hl-line">
+      <span class="reveal"><span>grows&nbsp;</span></span>
+      <em class="hl-italic"><span class="reveal"><span>ideas.</span></span></em>
+    </span>
+  </h1>
+
+  <div class="hero-foot">
+    <div class="hf-left">
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"><i></i></div>
+      </div>
+    </div>
+    <p class="hero-tag">
+      We’re <strong>SEED</strong> — a small, independent studio building brands, websites
+      and motion for ambitious founders, makers and culture-shapers.
+    </p>
+    <div class="hf-right">
+      <span class="hf-num">(01)</span>
+      <span class="hf-sm">Est. 2021</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============== TICKER ============== -->
+<section class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+    <span class="t-item">SEED <i>✺</i></span>
+  </div>
+</section>
+
+<!-- ============== INTRO ============== -->
+<section class="intro" id="studio">
+  <div class="intro-grid">
+    <div class="intro-tag">
+      <span class="kbd">(02)</span>
+      <span>The Studio</span>
+    </div>
+    <h2 class="intro-h">
+      <span class="reveal"><span>We plant ideas.</span></span>
+      <span class="reveal"><span>We grow brands.</span></span>
+      <span class="reveal"><span><em>We make things that move.</em></span></span>
+    </h2>
+    <div class="intro-text">
+      <p>
+        SEED is a multi-disciplinary studio that designs at the intersection of
+        <em>brand</em>, <em>technology</em> and <em>motion</em>. We work in tight,
+        senior teams — no middlemen, no fluff — to ship work that actually performs.
+      </p>
+      <ul class="intro-stats">
+        <li><b data-count="120">0</b><span>Projects launched</span></li>
+        <li><b data-count="38">0</b><span>Active partners</span></li>
+        <li><b data-count="14">0</b><span>Awards &amp; mentions</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WORK ============== -->
+<section class="work" id="work">
+  <header class="work-head">
+    <div class="wh-left">
+      <span class="kbd">(03)</span>
+      <span>Selected Work</span>
+    </div>
+    <h3 class="wh-title">
+      <span class="reveal"><span>Recent harvests</span></span>
+    </h3>
+    <a class="wh-all" href="#" data-hover>Index · 24</a>
+  </header>
+
+  <ul class="work-list" id="workList">
+    <li class="work-item" data-color="#FF5B22" data-img="grad-a">
+      <a href="#" data-cursor="View case">
+        <span class="wi-index">01</span>
+        <span class="wi-title">Bloom &amp; Co.</span>
+        <span class="wi-meta">Brand · Web · 2025</span>
+        <span class="wi-arrow">↗</span>
+        <span class="wi-preview wi-preview--a" aria-hidden="true"></span>
+      </a>
+    </li>
+    <li class="work-item" data-color="#1E5BFF" data-img="grad-b">
+      <a href="#" data-cursor="View case">
+        <span class="wi-index">02</span>
+        <span class="wi-title">Northwind Coffee</span>
+        <span class="wi-meta">Identity · Packaging · 2025</span>
+        <span class="wi-arrow">↗</span>
+        <span class="wi-preview wi-preview--b" aria-hidden="true"></span>
+      </a>
+    </li>
+    <li class="work-item" data-color="#13B36A" data-img="grad-c">
+      <a href="#" data-cursor="View case">
+        <span class="wi-index">03</span>
+        <span class="wi-title">Halcyon FM</span>
+        <span class="wi-meta">Digital · Motion · 2024</span>
+        <span class="wi-arrow">↗</span>
+        <span class="wi-preview wi-preview--c" aria-hidden="true"></span>
+      </a>
+    </li>
+    <li class="work-item" data-color="#0F0F0F" data-img="grad-d">
+      <a href="#" data-cursor="View case">
+        <span class="wi-index">04</span>
+        <span class="wi-title">Atelier Mori</span>
+        <span class="wi-meta">Brand System · 2024</span>
+        <span class="wi-arrow">↗</span>
+        <span class="wi-preview wi-preview--d" aria-hidden="true"></span>
+      </a>
+    </li>
+    <li class="work-item" data-color="#FF2DCB" data-img="grad-e">
+      <a href="#" data-cursor="View case">
+        <span class="wi-index">05</span>
+        <span class="wi-title">Pulse Wearables</span>
+        <span class="wi-meta">Product · Web · 2024</span>
+        <span class="wi-arrow">↗</span>
+        <span class="wi-preview wi-preview--e" aria-hidden="true"></span>
+      </a>
+    </li>
+    <li class="work-item" data-color="#F5C400" data-img="grad-f">
+      <a href="#" data-cursor="View case">
+        <span class="wi-index">06</span>
+        <span class="wi-title">Sunder Studios</span>
+        <span class="wi-meta">Film · Direction · 2023</span>
+        <span class="wi-arrow">↗</span>
+        <span class="wi-preview wi-preview--f" aria-hidden="true"></span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+<!-- ============== MARQUEE BIG ============== -->
+<section class="big-marquee" aria-hidden="true">
+  <div class="bm-track">
+    <span>Make&nbsp;it&nbsp;grow&nbsp;<i>✺</i>&nbsp;</span>
+    <span>Make&nbsp;it&nbsp;grow&nbsp;<i>✺</i>&nbsp;</span>
+    <span>Make&nbsp;it&nbsp;grow&nbsp;<i>✺</i>&nbsp;</span>
+    <span>Make&nbsp;it&nbsp;grow&nbsp;<i>✺</i>&nbsp;</span>
+  </div>
+  <div class="bm-track bm-track--rev">
+    <span><em>and grow</em>&nbsp;<i>✺</i>&nbsp;</span>
+    <span><em>and grow</em>&nbsp;<i>✺</i>&nbsp;</span>
+    <span><em>and grow</em>&nbsp;<i>✺</i>&nbsp;</span>
+    <span><em>and grow</em>&nbsp;<i>✺</i>&nbsp;</span>
+  </div>
+</section>
+
+<!-- ============== SERVICES ============== -->
+<section class="services" id="services">
+  <header class="services-head">
+    <div class="sh-left">
+      <span class="kbd">(04)</span>
+      <span>Capabilities</span>
+    </div>
+    <h3 class="sh-title">
+      <span class="reveal"><span>What we do,</span></span>
+      <span class="reveal"><span><em>end-to-end.</em></span></span>
+    </h3>
+  </header>
+
+  <div class="services-list">
+    <article class="srv">
+      <span class="srv-num">01</span>
+      <h4 class="srv-h">Brand Identity</h4>
+      <p class="srv-p">Naming, strategy, visual identity systems, guidelines, packaging, environments.</p>
+      <ul class="srv-tags"><li>Strategy</li><li>Logo</li><li>System</li><li>Guidelines</li></ul>
+    </article>
+    <article class="srv">
+      <span class="srv-num">02</span>
+      <h4 class="srv-h">Digital &amp; Web</h4>
+      <p class="srv-p">Editorial sites, product marketing, e-commerce, micro-experiences. Headless &amp; bespoke.</p>
+      <ul class="srv-tags"><li>UX</li><li>UI</li><li>Build</li><li>CMS</li></ul>
+    </article>
+    <article class="srv">
+      <span class="srv-num">03</span>
+      <h4 class="srv-h">Motion &amp; Film</h4>
+      <p class="srv-p">Brand films, product reveals, social cut-downs, motion identity, 3D &amp; type in motion.</p>
+      <ul class="srv-tags"><li>Direction</li><li>3D</li><li>Edit</li><li>Sound</li></ul>
+    </article>
+    <article class="srv">
+      <span class="srv-num">04</span>
+      <h4 class="srv-h">Content &amp; Campaign</h4>
+      <p class="srv-p">Always-on content, launch campaigns, photography, art direction, paid creative.</p>
+      <ul class="srv-tags"><li>Art Dir.</li><li>Photo</li><li>Copy</li><li>Paid</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============== CLIENTS ============== -->
+<section class="clients">
+  <div class="clients-head">
+    <span class="kbd">(05)</span>
+    <span>In good company</span>
+  </div>
+  <div class="clients-grid">
+    <span>BLOOM</span>
+    <span>NORTHWIND</span>
+    <span>HALCYON</span>
+    <span>ATELIER&nbsp;MORI</span>
+    <span>PULSE</span>
+    <span>SUNDER</span>
+    <span>OVA&nbsp;LABS</span>
+    <span>FERN&amp;CO</span>
+    <span>QUIET&nbsp;HOURS</span>
+    <span>KITE</span>
+    <span>NEON&nbsp;PARK</span>
+    <span>UNDERSTORY</span>
+  </div>
+</section>
+
+<!-- ============== PROCESS ============== -->
+<section class="process">
+  <header class="process-head">
+    <div class="ph-left">
+      <span class="kbd">(06)</span>
+      <span>How we work</span>
+    </div>
+    <h3 class="ph-title">
+      <span class="reveal"><span>From seed</span></span>
+      <span class="reveal"><span><em>to system.</em></span></span>
+    </h3>
+  </header>
+  <div class="process-rail">
+    <div class="prc"><span class="prc-n">01</span><h5>Plant</h5><p>Workshops, audits, positioning. We find the idea worth growing.</p></div>
+    <div class="prc"><span class="prc-n">02</span><h5>Sprout</h5><p>Concepts, exploration, fast prototypes. We try a lot, kill the rest.</p></div>
+    <div class="prc"><span class="prc-n">03</span><h5>Grow</h5><p>Systems, components, motion language, build. We make it real.</p></div>
+    <div class="prc"><span class="prc-n">04</span><h5>Harvest</h5><p>Launch, measure, iterate. We stick around for season two.</p></div>
+  </div>
+</section>
+
+<!-- ============== CTA / CONTACT ============== -->
+<section class="cta" id="contact">
+  <div class="cta-meta">
+    <span class="kbd">(07)</span>
+    <span>Let’s grow something</span>
+  </div>
+
+  <a href="mailto:hello@seed.media" class="cta-mega" data-cursor="Say hi">
+    <span class="ctm-line">
+      <span class="reveal"><span>Have a brief?</span></span>
+    </span>
+    <span class="ctm-line ctm-line--mail">
+      <span class="reveal"><span>hello@seed.media</span></span>
+      <span class="ctm-orb">↗</span>
+    </span>
+  </a>
+
+  <div class="cta-grid">
+    <div>
+      <span class="kbd-sm">New business</span>
+      <a href="mailto:new@seed.media" data-hover>new@seed.media</a>
+    </div>
+    <div>
+      <span class="kbd-sm">Careers</span>
+      <a href="mailto:jobs@seed.media" data-hover>jobs@seed.media</a>
+    </div>
+    <div>
+      <span class="kbd-sm">Press</span>
+      <a href="mailto:press@seed.media" data-hover>press@seed.media</a>
+    </div>
+    <div>
+      <span class="kbd-sm">Studio</span>
+      <span>Bandra W, Mumbai</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+
+  <div class="footer-mega" aria-hidden="true">
+    <span>SEED</span>
+  </div>
+
+  <div class="footer-grid">
+    <div class="fg-col">
+      <span class="kbd-sm">Studio</span>
+      <p>SEED Media Pvt. Ltd.<br/>Bandra West, Mumbai 400050<br/>India</p>
+    </div>
+    <div class="fg-col">
+      <span class="kbd-sm">Follow</span>
+      <ul class="fg-social">
+        <li><a href="#" data-hover>Instagram <i>↗</i></a></li>
+        <li><a href="#" data-hover>Behance <i>↗</i></a></li>
+        <li><a href="#" data-hover>LinkedIn <i>↗</i></a></li>
+        <li><a href="#" data-hover>Read.cv <i>↗</i></a></li>
+      </ul>
+    </div>
+    <div class="fg-col">
+      <span class="kbd-sm">Index</span>
+      <ul class="fg-links">
+        <li><a href="#work" data-hover>Work</a></li>
+        <li><a href="#services" data-hover>Services</a></li>
+        <li><a href="#studio" data-hover>Studio</a></li>
+        <li><a href="#contact" data-hover>Contact</a></li>
+      </ul>
+    </div>
+    <div class="fg-col fg-clock">
+      <span class="kbd-sm">Local time</span>
+      <span class="fg-time" id="fgTime">—</span>
+      <span class="fg-meta">IST · UTC+5:30</span>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© SEED Media — All things growing.</span>
+    <span>Built with care · v2.6</span>
+  </div>
+</footer>
+
+</main>
+
+<script src="seed.js"></script>
+</body>
+</html>
